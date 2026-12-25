@@ -2,6 +2,8 @@
 
 > **⚠️ MANDATORY RULE — ভিডিও বানাইতে হবে এই নিয়ম মেনেই (locked 2026-12-25):** whoever makes a video from this repo MUST follow every rule in this file exactly — style, colourful gorgeous clothes/backgrounds, decent dress, human teeth, age-based separate voices, consistency, subtitles, format, and especially the HOOK in the first 2 seconds. No rule may be skipped, changed or ignored. If a rule cannot be followed, stop and tell Noman instead of making a wrong video. হুক ছাড়া কোনো এপিসোড চলবে না — first 2 seconds must have a strong funny/shocking hook line with a big expression close-up.
 
+> **TELEGRAM DELIVERY LOCK (locked 2026-12-25):** after creating/finishing any video (or image/file) from this repo, directly send the finished file to Noman's Telegram bot **@myfilesfrom_bot** (https://t.me/myfilesfrom_bot). Do not only keep it in chat. If the Telegram bot connection is not available in that account, tell Noman and give him the file in chat instead. ভিডিও বানানো শেষ হলেই সরাসরি এই Telegram বটে পাঠাই দিতে হবে।
+
 
 > **VOICE CASTING LOCK — age-based, separate voice per character, same in every episode (locked 2026-12-25):**
 > - Ivy (23): young male, bright medium pitch, fast, overconfident.
