@@ -1,3 +1,8 @@
+
+> **Dress rule (locked 2026-12-25):** modern and gorgeous, but always decent, modest, respectable quality clothing — loose comfortable fit, no ripped or tight clothes, no exposed midriff — so small children can watch and learn good manners.
+
+> **Approved outfit lock (v5, 2026-12-25):** 1 Ivy neat shirt+tee, straight jeans, sneakers, red gamchha · 2 Rahima purple-border sari, long-sleeve blouse, modest drape · 3 Karim embroidered panjabi, pajama, loafers, orange scarf · 4 Mitu long kurti, straight pants, yellow dupatta · 5 Ratan hoodie, loose joggers, sneakers, teal cap backwards · 6 Hanif smart shirt, trousers, loafers, green apron, kettle · 7 Amena sky-blue-border sari, shawl, stick · 8 Selim loose elbow-sleeve tee, cargo pants, sneakers, blue head gamchha, spade · 9 Sharmin rose-pink hijab, loose long full-sleeve dress, tray · 10 Jalil polo, straight jeans, sneakers, maroon cap, bell. Never revert to lungi/vest/old outfits; never ripped, tight or immodest.
+
 # Cartoon Cast — Complete Character MD (10 Characters, One File)
 
 > **Token rule:** For a normal episode, input only **Part 1 — Low-Token Runtime** below. Use **Part 2 — Full Character Bible** only when creating new character sheets, fixing consistency, or developing a character. This keeps one file while token cost stays low.
@@ -12,7 +17,7 @@ All images are hosted in the public GitHub repo developer-faisal06/cartoon-cast-
 
 ### Per-character mega sheets
 
-Each sheet contains front / three-quarter / side views, 10 expressions, 7 mouth shapes, 6 poses, and close-ups of eyes, nose, lips, hands, feet, dress and signature item.
+Each sheet is an advanced-pro maximum-detail model sheet: large front / three-quarter / side full-body views, 10-expression row, 7 mouth-shape row, 6-pose row, and detailed close-ups of eyes, nose, lips, hands, feet/shoes, dress fabric and signature item — all in the approved modern decent style (v5).
 
 ![1 Ivy mega sheet](https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/01-ivy-sheet.webp)
 
@@ -56,7 +61,7 @@ Each sheet contains front / three-quarter / side views, 10 expressions, 7 mouth 
 - আইভি, ২৩, Bangladeshi village-family comedy-র main character
 - Slim tall, long face, pointed chin, big expressive eyes, thick eyebrows, long pointed nose, crooked smile, light stubble
 - Messy black spiky hair; **one large curl on viewer's left forehead — never remove**
-- Loose white-gray striped short-sleeve shirt, gray-black checked lungi, brown sandals
+- Neat modern buttoned shirt over a plain tee, clean straight jeans (never ripped), sneakers; decent loose comfortable fit
 - **Bright red checked gamchha on left shoulder — always visible**
 - Style: detailed grayscale webtoon/anime, clean line art, gray shading; only gamchha strongly coloured
 - Personality: overconfident, lazy shortcut-seeker, kind-hearted; plan backfires, then pretends it was planned
@@ -67,16 +72,16 @@ Each sheet contains front / three-quarter / side views, 10 expressions, 7 mouth 
 - Mouth scale: closed 0%, soft speech 15–30%, normal 35–55%, loud 60–80%, shout/laugh 85–100%; jaw pivots below ears, head never stretches
 
 ## Locked Cast — Choose Per Story (max 3 speaking)
-1. **আইভি, 23, 170 cm** — slim, spiky hair + forehead curl, striped shirt, lungi, red gamchha; overconfident shortcut-seeker.
-2. **রহিমা, 48, 157 cm** — mother, medium build, round face, hair bun, grayscale sari + purple border, strict loving; firm female voice.
-3. **করিম, 55, 168 cm** — father, round belly, bald patch, thick moustache, panjabi, lungi, orange scarf; calm dry humour, deep slow voice.
-4. **মিতু, 19, 160 cm** — sister, slim, heart face, long side braid, salwar kameez + yellow dupatta, book/phone; smart teasing, bright female voice.
-5. **রতন, 24, 163 cm** — friend, short stocky, curly hair, backwards teal cap, oversized T-shirt, lungi; excitable, talks too much, fast loud voice.
-6. **হানিফ কাকা, 50, 173 cm** — tea-stall owner, lean tall, round glasses, short gray beard, green apron, tea kettle; dry village gossip, slow measured voice.
-7. **আমেনা দাদি, 72, 150 cm** — grandmother, small frail, white bun, round glasses, white sari + sky-blue border, walking stick; wise mischievous, soft elderly voice.
-8. **সেলিম চাচা, 42, 175 cm** — farmer uncle, muscular, square jaw, short beard, deep-blue head gamchha, vest, lungi, spade; blunt hardworking, loud voice.
-9. **শারমিন ভাবি, 28, 162 cm** — sister-in-law, oval face, rose-pink headscarf, salwar kameez, tray/bag; kind clever mediator, soft clear voice.
-10. **জলিল, 35, 165 cm** — rickshaw puller, wiry athletic, short moustache, maroon cap forwards, checked shirt, lungi, rickshaw bell; cheerful street-smart, fast friendly voice.
+1. **আইভি, 23, 170 cm** — slim, spiky hair + forehead curl, neat modern shirt, straight jeans, sneakers, red gamchha; overconfident shortcut-seeker.
+2. **রহিমা, 48, 157 cm** — mother, medium build, round face, hair bun, premium sari with deep-purple border, long-sleeve blouse, modest drape covering waist fully, strict loving; firm female voice.
+3. **করিম, 55, 168 cm** — father, round belly, bald patch, thick moustache, embroidered panjabi, pajama trousers, loafers, orange scarf; calm dry humour, deep slow voice.
+4. **মিতু, 19, 160 cm** — sister, slim, heart face, long side braid, modest long kurti below knees, straight pants, yellow dupatta draped decently over shoulders, book/phone; smart teasing, bright female voice.
+5. **রতন, 24, 163 cm** — friend, short stocky, curly hair, backwards teal cap, clean hoodie, loose joggers, sneakers; excitable, talks too much, fast loud voice.
+6. **হানিফ কাকা, 50, 173 cm** — tea-stall owner, lean tall, round glasses, short gray beard, smart shirt, trousers, loafers, green apron, tea kettle; dry village gossip, slow measured voice.
+7. **আমেনা দাদি, 72, 150 cm** — grandmother, small frail, white bun, round glasses, elegant white sari with sky-blue border, modest drape, soft shawl, walking stick; wise mischievous, soft elderly voice.
+8. **সেলিম চাচা, 42, 175 cm** — farmer uncle, muscular, square jaw, short beard, deep-blue head gamchha, loose elbow-sleeve T-shirt (never tight/sleeveless), loose cargo pants, sneakers, spade; blunt hardworking, loud voice.
+9. **শারমিন ভাবি, 28, 162 cm** — sister-in-law, oval face, rose-pink hijab, loose long full-sleeve embroidered dress, flat sandals, tray/bag; kind clever mediator, soft clear voice.
+10. **জলিল, 35, 165 cm** — rickshaw puller, wiry athletic, short moustache, maroon cap forwards, neat polo shirt, straight jeans, sneakers, rickshaw bell; cheerful street-smart, fast friendly voice.
 - Same grayscale webtoon style for all; only signature colours above stay coloured. Keep height differences, hairstyles, lips/mouth scale and outfits locked. Any character can lead; Ivy is not mandatory in every story.
 
 ## Behaviour Lock
@@ -99,7 +104,7 @@ Each sheet contains front / three-quarter / side views, 10 expressions, 7 mouth 
 
 ## Master Prompt (Ivy — adapt name/look per cast member)
 ```text
-Ivy, slim 23-year-old Bangladeshi village man, long expressive face, big eyes, thick eyebrows, long pointed nose, crooked smile, light stubble, messy black spiky hair with one large curl on viewer's left forehead, striped short-sleeve shirt, checked lungi, brown sandals, bright red checked gamchha on left shoulder. Detailed grayscale webtoon/anime cartoon, clean line art, gray shading, red gamchha only strong colour. Same face/outfit every scene, correct hands, five fingers each. No stickman, doodle, chibi, full-colour, photorealistic, 3D, cap, glasses, beard, extra fingers, distorted face, text, watermark.
+Ivy, slim 23-year-old Bangladeshi village man, long expressive face, big eyes, thick eyebrows, long pointed nose, crooked smile, light stubble, messy black spiky hair with one large curl on viewer's left forehead, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers, bright red checked gamchha on left shoulder. Detailed grayscale webtoon/anime cartoon, clean line art, gray shading, red gamchha only strong colour. Same face/outfit every scene, correct hands, five fingers each. No stickman, doodle, chibi, full-colour, photorealistic, 3D, cap, glasses, beard, extra fingers, distorted face, text, watermark.
 ```
 
 ## Scene Template
@@ -214,13 +219,13 @@ These details must stay identical in every image, scene and video.
 
 ### Signature outfit
 
-- Short-sleeve white-and-gray horizontally striped button shirt
-- Shirt is slightly loose and sometimes untucked on one side
-- Gray-and-black checked lungi reaching below the knees
+- Neat modern buttoned shirt over a plain tee, sleeves to the wrist, properly buttoned
+- Clean straight jeans, never ripped or tight, decent loose comfortable fit
+- Clean sneakers
 - Simple brown sandals
 - **Bright red checked gamchha towel over his left shoulder**
 - The red gamchha is his main identity symbol and must always be visible unless the story specifically requires him to hold it in his hand
-- No modern jacket, jeans, sneakers, sunglasses, watch, jewellery or branded clothing
+- Modern but decent: no ripped/tight clothes, no sunglasses, no branded logos; a simple wristwatch is allowed
 
 ### Colour rule
 
@@ -313,9 +318,8 @@ Use these measurements as locked proportions. In drawings, relative proportions 
 
 ### Clothing measurements
 
-- Shirt stripes: Thin horizontal stripes, evenly spaced
-- Shirt sleeves end just above the elbow
-- Lungi top sits at the waist and hem ends below the knees, above the ankles
+- Shirt: neat modern buttoned shirt over plain tee, subtle gray tones, sleeves to wrist
+- Jeans: clean straight fit, full length to sneakers, never ripped or skin-tight
 - Gamchha size look: About 90 × 45 cm, folded lengthwise over the left shoulder, ends reaching waist level
 - Sandals: Flat brown village sandals with one toe strap
 
@@ -333,7 +337,7 @@ Use these measurements as locked proportions. In drawings, relative proportions 
 ## 4. Master Character Prompt — Copy and Paste Anywhere
 
 ```text
-Create Ivy, a 23-year-old Bangladeshi village comedy cartoon character, slim and tall, long expressive face, slightly pointed chin, big expressive eyes with white highlights, thick black eyebrows, long slightly pointed nose, crooked confident smile, light short stubble, large expressive ears, long neck, narrow shoulders, messy black spiky hair with one large curl falling on the viewer's left side of his forehead. He always wears a loose short-sleeve white-and-gray horizontally striped button shirt, a gray-and-black checked lungi below the knees, simple brown sandals, and a bright red checked gamchha towel over his left shoulder. Detailed grayscale webtoon/anime cartoon style, clean black line art, detailed gray shading and cross-hatching, mostly black-white-gray with the red gamchha as the only strong selective colour accent. Expressive facial acting, readable silhouette, correct anatomy, five fingers on each hand. Keep exactly the same face, hair curl, body shape, outfit and red gamchha in every scene. Not stickman, not doodle, not chibi, not full-colour, not photorealistic, not 3D, no cap, no glasses, no beard, no modern clothes, no extra fingers, no distorted hands, no watermark, no text.
+Create Ivy, a 23-year-old Bangladeshi village comedy cartoon character, slim and tall, long expressive face, slightly pointed chin, big expressive eyes with white highlights, thick black eyebrows, long slightly pointed nose, crooked confident smile, light short stubble, large expressive ears, long neck, narrow shoulders, messy black spiky hair with one large curl falling on the viewer's left side of his forehead. He always wears a neat modern buttoned shirt over a plain tee, clean straight jeans, sneakers, and a bright red checked gamchha towel over his left shoulder. Detailed grayscale webtoon/anime cartoon style, clean black line art, detailed gray shading and cross-hatching, mostly black-white-gray with the red gamchha as the only strong selective colour accent. Expressive facial acting, readable silhouette, correct anatomy, five fingers on each hand. Keep exactly the same face, hair curl, body shape, outfit and red gamchha in every scene. Not stickman, not doodle, not chibi, not full-colour, not photorealistic, not 3D, no cap, no glasses, no beard, no ripped/tight/immodest clothes, no extra fingers, no distorted hands, no watermark, no text.
 ```
 
 ---
@@ -343,7 +347,7 @@ Create Ivy, a 23-year-old Bangladeshi village comedy cartoon character, slim and
 Use this first to create the permanent reference sheet.
 
 ```text
-Professional animation character model sheet of Ivy, the same 23-year-old slim Bangladeshi village man in every panel: messy black spiky hair with one large curl on the viewer's left forehead, long expressive face, big eyes, thick eyebrows, long pointed nose, crooked smile, light stubble, striped short-sleeve shirt, checked lungi, brown sandals and bright red gamchha over his left shoulder. Show full-body front view, three-quarter view, side view and back view in one row, identical height and proportions, neutral standing pose, plain very light gray background. Detailed grayscale webtoon/anime line art with gray shading; only the gamchha is bright red. Clean model-sheet layout, no text, no labels, no extra characters, no cropped feet, correct hands with five fingers each.
+Professional animation character model sheet of Ivy, the same 23-year-old slim Bangladeshi village man in every panel: messy black spiky hair with one large curl on the viewer's left forehead, long expressive face, big eyes, thick eyebrows, long pointed nose, crooked smile, light stubble, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers and bright red gamchha over his left shoulder. Show full-body front view, three-quarter view, side view and back view in one row, identical height and proportions, neutral standing pose, plain very light gray background. Detailed grayscale webtoon/anime line art with gray shading; only the gamchha is bright red. Clean model-sheet layout, no text, no labels, no extra characters, no cropped feet, correct hands with five fingers each.
 ```
 
 ---
@@ -351,7 +355,7 @@ Professional animation character model sheet of Ivy, the same 23-year-old slim B
 ## 6. Expression Sheet Prompt
 
 ```text
-Expression sheet of the exact same cartoon character Ivy: slim 23-year-old Bangladeshi village man, messy spiky black hair with one large curl on the viewer's left forehead, long face, big expressive eyes, thick eyebrows, long pointed nose, light stubble, striped shirt and bright red gamchha on his left shoulder. Show eight head-and-shoulders expressions in a clean 4 by 2 grid: confident smile, laughing, shocked, angry, scared, confused, embarrassed, and caught-red-handed guilty expression. Same face and proportions in every panel. Detailed grayscale webtoon/anime cartoon, clean black line art, gray shading, only the gamchha in bright red, plain light gray background, no text, no labels, no extra characters.
+Expression sheet of the exact same cartoon character Ivy: slim 23-year-old Bangladeshi village man, messy spiky black hair with one large curl on the viewer's left forehead, long face, big expressive eyes, thick eyebrows, long pointed nose, light stubble, neat modern shirt and bright red gamchha on his left shoulder. Show eight head-and-shoulders expressions in a clean 4 by 2 grid: confident smile, laughing, shocked, angry, scared, confused, embarrassed, and caught-red-handed guilty expression. Same face and proportions in every panel. Detailed grayscale webtoon/anime cartoon, clean black line art, gray shading, only the gamchha in bright red, plain light gray background, no text, no labels, no extra characters.
 ```
 
 ---
@@ -359,7 +363,7 @@ Expression sheet of the exact same cartoon character Ivy: slim 23-year-old Bangl
 ## 7. Mouth / Lip-Sync Sheet Prompt
 
 ```text
-Lip-sync mouth-shape sheet of the exact same cartoon character Ivy, head and shoulders, front view, same messy spiky hair with one large forehead curl, long face, big eyes, thick eyebrows, long pointed nose, light stubble, striped shirt and red gamchha. Show eight mouth shapes in a clean grid: mouth fully closed, small smile, slightly open, wide open speaking, round O mouth, teeth showing, shouting mouth, and embarrassed tight-lip mouth. Keep the eyes, nose, hair, face shape and head position identical; change only the mouth and small cheek movement. Detailed grayscale webtoon/anime line art, gray shading, only the gamchha in bright red, plain light gray background, no text, no labels.
+Lip-sync mouth-shape sheet of the exact same cartoon character Ivy, head and shoulders, front view, same messy spiky hair with one large forehead curl, long face, big eyes, thick eyebrows, long pointed nose, light stubble, neat modern shirt and red gamchha. Show eight mouth shapes in a clean grid: mouth fully closed, small smile, slightly open, wide open speaking, round O mouth, teeth showing, shouting mouth, and embarrassed tight-lip mouth. Keep the eyes, nose, hair, face shape and head position identical; change only the mouth and small cheek movement. Detailed grayscale webtoon/anime line art, gray shading, only the gamchha in bright red, plain light gray background, no text, no labels.
 ```
 
 ### Lip-sync rules
@@ -377,7 +381,7 @@ Lip-sync mouth-shape sheet of the exact same cartoon character Ivy, head and sho
 ## 8. Pose and Action Sheet Prompt
 
 ```text
-Action pose sheet of the exact same cartoon character Ivy: slim 23-year-old Bangladeshi village man, messy spiky hair with one large forehead curl, striped shirt, checked lungi, brown sandals and bright red gamchha over his left shoulder. Show six full-body poses: standing confidently with hands on hips, tapping his temple while getting an idea, flicking the red gamchha over his shoulder, running in panic, sitting on the ground embarrassed, and freezing in shock with both hands raised. Same face, body proportions and outfit in every pose. Detailed grayscale webtoon/anime cartoon, clean line art, gray shading, only the gamchha in bright red, plain light gray background, no text, no extra characters, correct hands and feet.
+Action pose sheet of the exact same cartoon character Ivy: slim 23-year-old Bangladeshi village man, messy spiky hair with one large forehead curl, neat modern shirt, straight jeans, sneakers and bright red gamchha over his left shoulder. Show six full-body poses: standing confidently with hands on hips, tapping his temple while getting an idea, flicking the red gamchha over his shoulder, running in panic, sitting on the ground embarrassed, and freezing in shock with both hands raised. Same face, body proportions and outfit in every pose. Detailed grayscale webtoon/anime cartoon, clean line art, gray shading, only the gamchha in bright red, plain light gray background, no text, no extra characters, correct hands and feet.
 ```
 
 ---
@@ -387,7 +391,7 @@ Action pose sheet of the exact same cartoon character Ivy: slim 23-year-old Bang
 Replace the bracketed parts for each scene. Keep the character description unchanged.
 
 ```text
-Portrait 4:5 Facebook Feed scene for a Bangladeshi village-family comedy cartoon. Ivy, a slim 23-year-old Bangladeshi village man with messy black spiky hair and one large curl on the viewer's left forehead, long expressive face, big eyes, thick eyebrows, long pointed nose, crooked smile, light stubble, loose white-and-gray striped short-sleeve shirt, gray-and-black checked lungi, brown sandals and a bright red checked gamchha over his left shoulder, is [ACTION] with a [EMOTION] expression in [LOCATION]. Detailed Bangladeshi village background with [BACKGROUND DETAILS]. Detailed grayscale webtoon/anime cartoon, clean black line art, detailed gray shading, mostly black-white-gray, red gamchha as the main selective colour accent, large readable character, cinematic composition, clear empty space at the bottom for Bangla captions, no text, no subtitles, no watermark, no extra fingers, no distorted face, not stickman, not doodle, not chibi, not full-colour, not photorealistic, not 3D.
+Portrait 4:5 Facebook Feed scene for a Bangladeshi village-family comedy cartoon. Ivy, a slim 23-year-old Bangladeshi village man with messy black spiky hair and one large curl on the viewer's left forehead, long expressive face, big eyes, thick eyebrows, long pointed nose, crooked smile, light stubble, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers and a bright red checked gamchha over his left shoulder, is [ACTION] with a [EMOTION] expression in [LOCATION]. Detailed Bangladeshi village background with [BACKGROUND DETAILS]. Detailed grayscale webtoon/anime cartoon, clean black line art, detailed gray shading, mostly black-white-gray, red gamchha as the main selective colour accent, large readable character, cinematic composition, clear empty space at the bottom for Bangla captions, no text, no subtitles, no watermark, no extra fingers, no distorted face, not stickman, not doodle, not chibi, not full-colour, not photorealistic, not 3D.
 ```
 
 ### Recommended reusable locations
@@ -408,7 +412,7 @@ Keep the same house, courtyard, tea stall and road design across episodes so the
 ## 10. Advanced Animation Prompt Template
 
 ```text
-Animate this portrait 4:5 grayscale Bangladeshi village-family cartoon scene for exactly [SECONDS] seconds. Keep Ivy's face, messy spiky hair with one large forehead curl, striped shirt, checked lungi and bright red gamchha completely consistent. Ivy performs this action: [ACTION]. His mouth opens and closes naturally in time with the Bangla dialogue, closing fully during silence. Add natural blinking, eyebrow movement, slight head tilt, breathing, hand gestures and cloth movement in the red gamchha. Use a slow cinematic push-in, then a quick cut to a close-up reaction at the punchline. Separate foreground, character and background layers with subtle parallax. Detailed grayscale webtoon/anime style, clean line art, only the gamchha in strong red colour. No face morphing, no changing clothes, no extra fingers, no warped hands, no random text, no subtitles burned into the scene, no full-colour conversion, no photorealistic or 3D look.
+Animate this portrait 4:5 grayscale Bangladeshi village-family cartoon scene for exactly [SECONDS] seconds. Keep Ivy's face, messy spiky hair with one large forehead curl, neat modern shirt, straight jeans and bright red gamchha completely consistent. Ivy performs this action: [ACTION]. His mouth opens and closes naturally in time with the Bangla dialogue, closing fully during silence. Add natural blinking, eyebrow movement, slight head tilt, breathing, hand gestures and cloth movement in the red gamchha. Use a slow cinematic push-in, then a quick cut to a close-up reaction at the punchline. Separate foreground, character and background layers with subtle parallax. Detailed grayscale webtoon/anime style, clean line art, only the gamchha in strong red colour. No face morphing, no changing clothes, no extra fingers, no warped hands, no random text, no subtitles burned into the scene, no full-colour conversion, no photorealistic or 3D look.
 ```
 
 ### Animation quality checklist
@@ -509,7 +513,7 @@ Selim Chacha 175 cm > Hanif Kaka 173 cm > Ivy 170 cm > Karim 168 cm > Jalil 165 
 
 ### 1. আইভি (Ivy) — 23, son
 
-Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair with one large forehead curl, striped shirt, checked lungi, bright red gamchha. Overconfident shortcut-seeker whose plan backfires. Voice: energetic young adult male, slightly nasal.
+Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair with one large forehead curl, neat modern shirt, straight jeans, bright red gamchha. Overconfident shortcut-seeker whose plan backfires. Voice: energetic young adult male, slightly nasal.
 
 ### 2. রহিমা (Rahima) — 48, mother
 
@@ -517,7 +521,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Round-oval face, full cheeks, strong arched eyebrows, large observant eyes, medium nose, firm chin
 - **Lips/mouth:** Medium lips, lower lip slightly fuller, mouth about 1.4× nose width; resting mouth is a straight strict line, smile is warm but rare; same mouth-opening scale as Ivy
 - **Hair:** Black hair with a few gray strands, centre parting, tight round bun at the back; never loose hair
-- **Outfit:** Grayscale cotton sari with a selective deep-purple border, blouse with elbow-length sleeves, simple sandals; wooden spoon or folded cloth in hand when at home
+- **Outfit:** Premium grayscale sari with selective deep-purple border, draped modestly covering the waist fully, long-sleeve blouse, simple sandals, small earrings; wooden spoon or folded cloth in hand when at home. Decent, respectable, children-safe
 - **Personality:** Strict, observant, impossible to fool, loving underneath; catches every shortcut plan
 - **Catchphrase:** “আমার চোখ ফাঁকি দিবি? আমি তোর মা!”
 - **Voice:** Warm but firm adult Bangladeshi female, clear, controlled; volume rises only on the final warning line
@@ -529,7 +533,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Round face, bald patch on top with short hair at the sides, thick black moustache, kind heavy-lidded eyes, broad nose, double chin
 - **Lips/mouth:** Medium lips mostly framed by the moustache, mouth about 1.3× nose width; slow knowing smile; teeth visible only in a broad laugh
 - **Hair:** Bald crown, short gray-black side hair; never a full head of hair
-- **Outfit:** Light grayscale panjabi, checked lungi, brown sandals, selective orange scarf around the neck
+- **Outfit:** Light grayscale embroidered panjabi, pajama trousers, polished loafers, selective orange scarf around the neck, simple wristwatch. Decent loose fit
 - **Personality:** Calm, experienced, quietly clever; lets a plan fail, then gives one final wise line
 - **Catchphrase:** “বুদ্ধি ভালো, কিন্তু হিসাবটা কাঁচা।”
 - **Voice:** Deep, slow, calm adult Bangladeshi male with dry humour and long pauses
@@ -541,7 +545,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Heart-shaped face, very large expressive eyes, neat arched eyebrows, small pointed nose, dimples when smiling
 - **Lips/mouth:** Medium lips, upper and lower lip balanced, mouth about 1.4× nose width; quick teasing smile, teeth visible in a grin
 - **Hair:** Long black hair in one thick side braid over her right shoulder, small hair clip; never a bun or short hair
-- **Outfit:** Grayscale salwar kameez with a selective yellow dupatta, flat sandals; often carries a book or phone
+- **Outfit:** Modest grayscale long kurti below the knees, loose comfortable fit, straight pants, selective yellow dupatta draped decently over both shoulders, flat sandals; often carries a book or phone
 - **Personality:** Smart, teasing, observant; asks innocent questions that expose secrets, then enjoys the reaction
 - **Catchphrase:** “আচ্ছা… তাহলে আসল ঘটনা এই?”
 - **Voice:** Bright young adult Bangladeshi female, quick, playful, clear; never a child voice
@@ -553,7 +557,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Round youthful adult face, huge round eyes, thick eyebrows, short round nose, wide grin, clean-shaven
 - **Lips/mouth:** Fuller lips, wide mouth about 1.7× nose width; open grin is his resting expression; teeth often visible
 - **Hair:** Dense black curly hair escaping from under a selective teal cap worn backwards; cap never faces forward
-- **Outfit:** Oversized light grayscale T-shirt, checked lungi, sandals; teal cap is his identity colour
+- **Outfit:** Clean light grayscale hoodie, loose jogger pants, sneakers; teal cap backwards is his identity colour. Decent loose fit
 - **Personality:** Loyal, excitable, believes every plan immediately, accidentally reveals secrets by talking too much
 - **Catchphrase:** “দোস্ত, প্ল্যানটা কিন্তু জোস!”
 - **Voice:** Fast, high-energy young adult Bangladeshi male, louder than Ivy, laughs easily
@@ -565,7 +569,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Long narrow face, deep smile lines, narrow knowing eyes behind round glasses, long nose, short gray beard
 - **Lips/mouth:** Thin lips partly framed by the beard, mouth about 1.3× nose width; dry half-smile, teeth rarely visible
 - **Hair:** Short gray-black hair combed back, short neat gray beard; glasses always on
-- **Outfit:** Grayscale shirt with rolled sleeves, lungi, selective green apron, sandals; often holds a tea kettle or glass
+- **Outfit:** Smart grayscale shirt, tailored trousers, loafers, selective green premium apron, wristwatch; often holds a tea kettle or glass
 - **Personality:** Village information centre; hears everything, comments dryly, never takes sides until the punchline
 - **Catchphrase:** “চা খাও, ঘটনা এমনিতেই বের হইব।”
 - **Voice:** Dry, measured older adult Bangladeshi male, slow delivery, perfect comic timing
@@ -577,7 +581,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Small wrinkled face, kind narrow eyes behind round glasses, small nose, deep smile lines, soft chin
 - **Lips/mouth:** Thin lips, mouth about 1.2× nose width; toothless-looking warm smile, teeth rarely visible; slow mouth movement
 - **Hair:** Thin white hair in a small low bun, partly covered by the sari end
-- **Outfit:** White grayscale sari with a selective sky-blue border, simple blouse, sandals, wooden walking stick
+- **Outfit:** Elegant white grayscale sari with selective sky-blue border draped modestly, soft shawl, simple blouse, sandals, wooden walking stick
 - **Personality:** Wise, mischievous, pretends not to hear when it suits her, remembers every old village story
 - **Catchphrase:** “আমি বুড়ি হইছি, বোকা হই নাই।”
 - **Voice:** Soft elderly Bangladeshi female, slow, warm, with sudden sharp comic timing
@@ -589,7 +593,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Square jaw, thick eyebrows, intense eyes, broad nose, short black beard, sun-darkened grayscale shading
 - **Lips/mouth:** Medium lips framed by the beard, mouth about 1.4× nose width; loud open laugh, teeth visible when laughing
 - **Hair:** Short black hair mostly covered by a selective deep-blue gamchha tied on his head
-- **Outfit:** Sleeveless grayscale vest over a checked lungi, sandals, deep-blue head gamchha; often carries a spade or basket
+- **Outfit:** Loose grayscale T-shirt with sleeves to the elbow (never tight, never sleeveless), loose cargo pants, sneakers, deep-blue head gamchha; often carries a spade or basket
 - **Personality:** Hardworking, blunt, generous, laughs loudly, no patience for lazy shortcuts
 - **Catchphrase:** “কাজে নাম, বুদ্ধি এমনিতেই আসব!”
 - **Voice:** Strong, loud adult Bangladeshi male, direct and energetic
@@ -601,7 +605,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Oval face, large gentle eyes, neat eyebrows, straight nose, soft cheeks, calm smile
 - **Lips/mouth:** Medium-full lips, mouth about 1.4× nose width; polite smile that turns knowing when she detects a lie
 - **Hair:** Hair fully covered by a selective rose-pink headscarf, neatly pinned; no loose hair visible
-- **Outfit:** Grayscale salwar kameez with rose-pink headscarf and matching dupatta edge, flat sandals; often carries a tray or shopping bag
+- **Outfit:** Loose long grayscale full-sleeve embroidered dress, selective rose-pink hijab neatly pinned, flat sandals; often carries a tray or shopping bag. Fully modest and respectable
 - **Personality:** Kind, clever mediator; solves family quarrels, quietly notices everything
 - **Catchphrase:** “ঝগড়া থামাও, আগে চা খাও।”
 - **Voice:** Soft, clear adult Bangladeshi female, calm and persuasive
@@ -613,7 +617,7 @@ Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, messy spiky hair wi
 - **Face:** Angular face, sharp eyes, thick eyebrows, medium nose, short moustache, determined chin
 - **Lips/mouth:** Medium lips, mouth about 1.4× nose width; quick grin, teeth visible when joking with passengers
 - **Hair:** Short black hair with a selective maroon cap worn forwards
-- **Outfit:** Grayscale checked shirt with rolled sleeves, lungi, sandals, maroon cap; rickshaw bell often in hand
+- **Outfit:** Neat grayscale polo shirt, straight jeans, sneakers, maroon cap forwards, wristwatch; rickshaw bell often in hand
 - **Personality:** Cheerful, street-smart, knows every village road and shortcut, bargains with humour
 - **Catchphrase:** “উঠেন ভাই, শর্টকাট আমি চিনি!”
 - **Voice:** Bright, fast adult Bangladeshi male, friendly bargaining tone
@@ -754,7 +758,7 @@ Every character must be recognisable by silhouette, posture, gesture, voice and 
 ## 15. Negative Prompt
 
 ```text
-stickman, doodle, chibi, cute full-colour cartoon, photorealistic, 3D render, Pixar style, anime girl, child character, sunglasses, jeans, sneakers, jacket, branded clothes, changing face, changing outfit, missing red gamchha, wrong gamchha colour, extra fingers, missing fingers, distorted hands, deformed face, crossed eyes, duplicate character, extra limbs, cropped feet, blurry line art, watermark, logo, random text, subtitles inside the image
+stickman, doodle, chibi, cute full-colour cartoon, photorealistic, 3D render, Pixar style, anime girl, child character, sunglasses, ripped jeans, tight clothes, exposed midriff, branded logos, changing face, changing outfit, missing red gamchha, wrong gamchha colour, extra fingers, missing fingers, distorted hands, deformed face, crossed eyes, duplicate character, extra limbs, cropped feet, blurry line art, watermark, logo, random text, subtitles inside the image
 ```
 
 ---
@@ -788,7 +792,7 @@ ivy-ep01-final-30s-480x600.mp4
 ## 17. One-Line Character Summary
 
 ```text
-Ivy is a slim, overconfident 23-year-old Bangladeshi village man with messy spiky hair, one large forehead curl, a striped shirt, checked lungi and a signature bright red gamchha; in every 30-second grayscale webtoon comedy, his shortcut plan backfires and he pretends it was his plan all along.
+Ivy is a slim, overconfident 23-year-old Bangladeshi village man with messy spiky hair, one large forehead curl, a neat modern shirt, straight jeans and a signature bright red gamchha; in every 30-second grayscale webtoon comedy, his shortcut plan backfires and he pretends it was his plan all along.
 ```
 
 ---
