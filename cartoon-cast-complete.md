@@ -981,3 +981,11 @@ Changed face/hair/outfit/colour/height; black-and-white or dull background/cloth
 ## 24. Episode Production Checklist
 1. Read this MD Part 1 + Part 3 and SERIES-LOG.md. 2. Lock story/script or transcribe voice. 3. Pick max 3 speakers, assign locked age voices. 4. Reuse cast/mega/background/effects sheets. 5. Build scenes colourful/gorgeous, decent dress, human teeth. 6. Animate smooth modern motion + mouth sync + blinking/gestures. 7. Add Bangla subtitles timed to voice. 8. Export 480x600, 30s, 3-4 MB. 9. Run Section 23 gates. 10. Show Noman, wait approval, then update SERIES-LOG.md.
 
+
+## 25. Advanced Sound, Camera, Thumbnail and Posting System
+- Sound: clear dialogue first, soft village ambience (birds, tea-stall sounds, rickshaw bell) low under voices, small comedy pop/whoosh only on punchline, no loud music over dialogue, no narrator.
+- Camera: start wide colourful establishing shot 1s, medium two-shot for dialogue, close-up reaction on twist/punchline, smooth eased push-in/pan, keep faces and mouths fully visible, subtitle-safe bottom area always empty.
+- Acting: blink every 2-4s, eyebrow/cheek movement with emotion, signature gesture per character, reaction hold 0.5s after punchline.
+- Thumbnail/first frame: biggest funny expression, 2 characters max, bright colourful background, no small text; first frame must work as thumbnail.
+- Title/caption for Facebook: short Bangla hook question, episode number, same series name every time; show Noman title+video before posting.
+- Retention: hook in first 2s, new visual change every 3-4s, twist before 27s, punchline last, loop-friendly ending reaction.
