@@ -1009,3 +1009,23 @@ This series is made fully professionally, so every hook must be built profession
 6. **Delivery:** loudest clear voice, fast pace, big mouth movement, eyebrow/cheek acting, tiny comedy sound pop, camera quick push-in.
 7. **Test:** if a viewer can scroll past in 2 seconds without curiosity, hook failed — rewrite hook before making video. Professional series = professional hook, every episode, no exception.
 8. **Story-based hook (locked 2026-12-25):** hook is always made from the story Noman gives for that episode — read his story first, find its funniest/most shocking moment or secret, and build the first-2-seconds hook from that exact story. Never use a random/generic hook that does not match the story. গল্প অনুযায়ী হুক হবে — যে গল্প বানাইতে বলা হবে, সেই গল্প অনুযায়ীই হুক দিতে হবে.
+
+## 28. Complete Emotion & Behaviour Bible — professional acting (locked 2026-12-25)
+Every character must be able to act ALL emotions professionally, with matching face, body, voice volume and mouth movement. সম্পূর্ণ ক্যারেক্টার, আচার-আচরণ আর সব আবেগ-অনুভূতি থাকতে হবে:
+- **Happy/laughing:** wide human-teeth smile, eyes squint, shoulders shake, bright voice, laugh sound.
+- **Angry (various):** mild irritation (frown, hands on hips), scolding (pointing finger, loud clear voice), furious (red face tint, steam effect, shouting, stomping) — keep decent, no abuse words.
+- **Whispering (ফিসফিস):** lean close, hand beside mouth, soft breathy low voice, small mouth movement, secret expression, other character leans in.
+- **Shouting/loud (জোরে জোরে):** wide open mouth, chest out, loud booming voice, echo feel, others react covering ears.
+- **Sad/crying:** droopy eyes, tears, trembling lip, slow soft voice, sniff sound, head down.
+- **Scared/shocked/surprised:** wide eyes, O mouth, jump back, sweat drops, gasp sound, freeze 0.5s.
+- **Embarrassed/shy:** blush cheeks, look away, scratch head, small nervous laugh, soft voice.
+- **Proud/confident:** chest out, chin up, temple tap, gamchha flick, strong voice.
+- **Jealous/suspicious:** side-eye, crossed arms, slow questioning voice, eyebrow raise.
+- **Loving/caring:** soft eyes, gentle smile, warm slow voice, hand on shoulder/head pat.
+- **Confused/thinking:** head tilt, finger on chin, question effect, humming sound.
+- **Guilty/caught:** freeze, guilty smile, hands up, nervous fast voice.
+- **Excited:** bounce walk, fast talking, sparkle effect, high voice.
+- **Tired/sleepy:** half-closed eyes, yawn, slow dragging voice, slouch.
+- **Emotional voice control:** same character voice, only volume/pitch/speed changes with emotion — whisper = very low+slow, normal = medium, angry/excited = loud+fast, sad = low+slow+trembling. Never change character identity.
+- **Behaviour/manners:** respectful to elders, decent language, no bad words, children-safe lessons, greeting elders, sharing, honesty — comedy without bad manners.
+- Reject scene if emotion face/voice/body do not match each other or dialogue.
