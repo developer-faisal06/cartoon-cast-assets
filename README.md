@@ -1,5 +1,8 @@
 # Cartoon Cast Assets — A to Z (Start Here)
 
+> **BACKGROUND COLOUR LOCK (locked 2026-12-25):** backgrounds are ALWAYS fully colourful and gorgeous — never black-and-white/grayscale. Rich vibrant colours, green trees, blue sky, warm cinematic light for house, courtyard, kitchen, veranda, tea stall/shop, road, market, pond, paddy field, rain and evening scenes. Only the characters keep the grayscale-plus-signature-colour look.
+
+
 > **GORGEOUS EVERYTHING (locked 2026-12-25):** not only characters — backgrounds, tea stall/shop, house, courtyard, road, market, props, lighting and every scene element must be gorgeous, premium, modern and beautiful, with rich detail and soft cinematic light, in the same style instruction above. Nothing plain, dull or basic anywhere in the frame.
 
 
