@@ -4,6 +4,10 @@
 
 > **TELEGRAM DELIVERY LOCK (locked 2026-12-25):** after creating/finishing any video (or image/file) from this repo, directly send the finished file to Noman's Telegram bot **@myfilesfrom_bot** (https://t.me/myfilesfrom_bot). Do not only keep it in chat. If the Telegram bot connection is not available in that account, tell Noman and give him the file in chat instead. ভিডিও বানানো শেষ হলেই সরাসরি এই Telegram বটে পাঠাই দিতে হবে।
 
+> **EPISODE WORKFLOW CHECKLIST (locked 2026-12-25):** 1) Read this file + SERIES-LOG.md. 2) Read Noman's story/voice first; build story-based hook for first 2 seconds. 3) Choose max 3 speaking characters. 4) Reuse repo sheets/backgrounds; max 1-2 new scenes only if needed. 5) Age-based separate voices, mouth moves with voice, emotion face/body/voice match. 6) Bangla subtitles bottom, timed with voice. 7) Export 480x600, 30 seconds, about 3-4 MB. 8) QC reject list check. 9) Send finished video directly to Telegram bot @myfilesfrom_bot and confirm delivery; also show in chat. 10) Update SERIES-LOG.md. Never post to Facebook without Noman's approval.
+>
+> **FILE NAMING + CAPTION (locked 2026-12-25):** name files `episode-001-<short-title>-480x600.mp4` in order. Telegram caption: episode number + Bangla hook title + one line story. Facebook title uses same hook + episode number + same series name every time.
+
 
 > **VOICE CASTING LOCK — age-based, separate voice per character, same in every episode (locked 2026-12-25):**
 > - Ivy (23): young male, bright medium pitch, fast, overconfident.
@@ -34,13 +38,13 @@
 > **IVY FACE LOCK (locked 2026-12-25, option 1 chosen):** Ivy's face is the soft handsome face with neat modern side-swept black hair, small forehead curl, gentle smile and big warm brown eyes, exactly as in cast-1-5.webp and assets/01-ivy-sheet.webp. Never use the old spiky-hair face.
 
 
-> **BACKGROUND COLOUR LOCK (locked 2026-12-25):** backgrounds are ALWAYS fully colourful and gorgeous — never black-and-white/fully colourful. Rich vibrant colours, green trees, blue sky, warm cinematic light for house, courtyard, kitchen, veranda, tea stall/shop, road, market, pond, paddy field, rain and evening scenes. Characters also wear fully colourful gorgeous clothes.
+> **BACKGROUND COLOUR LOCK (locked 2026-12-25):** backgrounds are ALWAYS fully colourful and gorgeous — never black-and-white or grayscale. Rich vibrant colours, green trees, blue sky, warm cinematic light for house, courtyard, kitchen, veranda, tea stall/shop, road, market, pond, paddy field, rain and evening scenes. Characters also wear fully colourful gorgeous clothes.
 
 
 > **GORGEOUS EVERYTHING (locked 2026-12-25):** not only characters — backgrounds, tea stall/shop, house, courtyard, road, market, props, lighting and every scene element must be gorgeous, premium, modern and beautiful, with rich detail and soft cinematic light, in the same style instruction above. Nothing plain, dull or basic anywhere in the frame.
 
 
-> **STYLE INSTRUCTION — FINAL (locked 2026-12-25):** detailed webtoon/anime cartoon, clean line art, big expressive eyes, FULLY COLOURFUL gorgeous clothes and backgrounds/shops, decent modest dress, human-like teeth. Never black-and-white, never fully colourful, never dull. Copy the colourful cast/background sheets in this repo exactly.
+> **STYLE INSTRUCTION — FINAL (locked 2026-12-25):** detailed webtoon/anime cartoon, clean line art, big expressive eyes, FULLY COLOURFUL gorgeous clothes and backgrounds/shops, decent modest dress, human-like teeth. Never black-and-white, never grayscale, never dull. Copy the colourful cast/background sheets in this repo exactly.
 
 > **Dress rule (locked 2026-12-25):** modern and gorgeous, but always decent, modest, respectable quality clothing — loose comfortable fit, no ripped or tight clothes, no exposed midriff — so small children can watch and learn good manners.
 
@@ -147,7 +151,7 @@ Each sheet is an advanced-pro maximum-detail model sheet: large front / three-qu
 
 ## Master Prompt (Ivy — adapt name/look per cast member)
 ```text
-Ivy, slim 23-year-old Bangladeshi village man, soft handsome face, big eyes, thick eyebrows, long pointed nose, gentle smile, neat modern side-swept black hair with one small forehead curl on viewer's left forehead, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers, bright red checked gamchha on left shoulder. Detailed fully colourful gorgeous webtoon/anime cartoon, clean line art, gray shading, red gamchha only strong colour. Same face/outfit every scene, correct hands, five fingers each. No stickman, doodle, chibi, full-colour, photorealistic, 3D, cap, glasses, beard, extra fingers, distorted face, text, watermark.
+Ivy, slim 23-year-old Bangladeshi village man, soft handsome face, big eyes, thick eyebrows, long pointed nose, gentle smile, neat modern side-swept black hair with one small forehead curl on viewer's left forehead, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers, bright red checked gamchha on left shoulder. Detailed fully colourful gorgeous webtoon/anime cartoon, clean line art, rich colourful shading, sky-blue shirt, coral tee, indigo jeans, red gamchha. Same face/outfit every scene, correct hands, five fingers each. No stickman, doodle, chibi, grayscale, black-and-white, photorealistic, 3D, cap, glasses, beard, extra fingers, distorted face, text, watermark.
 ```
 
 ## Scene Template
@@ -380,7 +384,7 @@ Use these measurements as locked proportions. In drawings, relative proportions 
 ## 4. Master Character Prompt — Copy and Paste Anywhere
 
 ```text
-Create Ivy, a 23-year-old Bangladeshi village comedy cartoon character, slim and tall, soft handsome face, slightly pointed chin, big expressive eyes with white highlights, thick black eyebrows, long slightly pointed nose, gentle confident smile, long neck, narrow shoulders, neat modern side-swept black hair with one small forehead curl falling on the viewer's left side of his forehead. He always wears a neat modern buttoned shirt over a plain tee, clean straight jeans, sneakers, and a bright red checked gamchha towel over his left shoulder. Detailed fully colourful gorgeous webtoon/anime cartoon style, clean black line art, detailed gray shading and cross-hatching, fully colourful gorgeous clothes with bright red gamchha. Expressive facial acting, readable silhouette, correct anatomy, five fingers on each hand. Keep exactly the same face, hair curl, body shape, outfit and red gamchha in every scene. Not stickman, not doodle, not chibi, not photorealistic, not 3D, no cap, no glasses, no beard, no ripped/tight/immodest clothes, no extra fingers, no distorted hands, no watermark, no text.
+Create Ivy, a 23-year-old Bangladeshi village comedy cartoon character, slim and tall, soft handsome face, slightly pointed chin, big expressive eyes with white highlights, thick black eyebrows, long slightly pointed nose, gentle confident smile, long neck, narrow shoulders, neat modern side-swept black hair with one small forehead curl falling on the viewer's left side of his forehead. He always wears a neat modern buttoned shirt over a plain tee, clean straight jeans, sneakers, and a bright red checked gamchha towel over his left shoulder. Detailed fully colourful gorgeous webtoon/anime cartoon style, clean black line art, rich colourful shading, fully colourful gorgeous clothes: sky-blue shirt, coral tee, indigo jeans, bright red gamchha. Expressive facial acting, readable silhouette, correct anatomy, five fingers on each hand. Keep exactly the same face, hair curl, body shape, outfit and red gamchha in every scene. Not stickman, not doodle, not chibi, not photorealistic, not 3D, no cap, no glasses, no beard, no ripped/tight/immodest clothes, no extra fingers, no distorted hands, no watermark, no text.
 ```
 
 ---
@@ -434,7 +438,7 @@ Action pose sheet of the exact same cartoon character Ivy: slim 23-year-old Bang
 Replace the bracketed parts for each scene. Keep the character description unchanged.
 
 ```text
-Portrait 4:5 Facebook Feed scene for a Bangladeshi village-family comedy cartoon. Ivy, a slim 23-year-old Bangladeshi village man with neat modern side-swept black hair and one small forehead curl on the viewer's left forehead, soft handsome face, big eyes, thick eyebrows, long pointed nose, gentle smile, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers and a bright red checked gamchha over his left shoulder, is [ACTION] with a [EMOTION] expression in [LOCATION]. Detailed Bangladeshi village background with [BACKGROUND DETAILS]. Detailed fully colourful gorgeous webtoon/anime cartoon, clean black line art, detailed gray shading, fully colourful gorgeous clothes and background, bright red gamchha, large readable character, cinematic composition, clear empty space at the bottom for Bangla captions, no text, no subtitles, no watermark, no extra fingers, no distorted face, not stickman, not doodle, not chibi, not photorealistic, not 3D.
+Portrait 4:5 Facebook Feed scene for a Bangladeshi village-family comedy cartoon. Ivy, a slim 23-year-old Bangladeshi village man with neat modern side-swept black hair and one small forehead curl on the viewer's left forehead, soft handsome face, big eyes, thick eyebrows, long pointed nose, gentle smile, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers and a bright red checked gamchha over his left shoulder, is [ACTION] with a [EMOTION] expression in [LOCATION]. Detailed Bangladeshi village background with [BACKGROUND DETAILS]. Detailed fully colourful gorgeous webtoon/anime cartoon, clean line art, rich colourful shading, fully colourful gorgeous clothes and background, bright red gamchha, large readable character, cinematic composition, clear empty space at the bottom for Bangla captions, no text, no subtitles, no watermark, no extra fingers, no distorted face, not stickman, not doodle, not chibi, not photorealistic, not 3D.
 ```
 
 ### Recommended reusable locations
@@ -801,7 +805,7 @@ Every character must be recognisable by silhouette, posture, gesture, voice and 
 ## 15. Negative Prompt
 
 ```text
-stickman, doodle, chibi, cute full-colour cartoon, photorealistic, 3D render, Pixar style, anime girl, child character, sunglasses, ripped jeans, tight clothes, exposed midriff, branded logos, changing face, changing outfit, missing red gamchha, wrong gamchha colour, extra fingers, missing fingers, distorted hands, deformed face, crossed eyes, duplicate character, extra limbs, cropped feet, blurry line art, watermark, logo, random text, subtitles inside the image
+stickman, doodle, chibi, grayscale, black-and-white, dull colours, photorealistic, 3D render, Pixar style, anime girl, child character, sunglasses, ripped jeans, tight clothes, exposed midriff, branded logos, changing face, changing outfit, missing red gamchha, wrong gamchha colour, extra fingers, missing fingers, distorted hands, deformed face, crossed eyes, duplicate character, extra limbs, cropped feet, blurry line art, watermark, logo, random text, subtitles inside the image
 ```
 
 ---

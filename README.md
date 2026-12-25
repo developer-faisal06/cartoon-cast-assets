@@ -4,6 +4,10 @@
 
 > **TELEGRAM DELIVERY LOCK (locked 2026-12-25):** after creating/finishing any video (or image/file) from this repo, directly send the finished file to Noman's Telegram bot **@myfilesfrom_bot** (https://t.me/myfilesfrom_bot). Do not only keep it in chat. If the Telegram bot connection is not available in that account, tell Noman and give him the file in chat instead. ভিডিও বানানো শেষ হলেই সরাসরি এই Telegram বটে পাঠাই দিতে হবে।
 
+> **EPISODE WORKFLOW CHECKLIST (locked 2026-12-25):** 1) Read this file + SERIES-LOG.md. 2) Read Noman's story/voice first; build story-based hook for first 2 seconds. 3) Choose max 3 speaking characters. 4) Reuse repo sheets/backgrounds; max 1-2 new scenes only if needed. 5) Age-based separate voices, mouth moves with voice, emotion face/body/voice match. 6) Bangla subtitles bottom, timed with voice. 7) Export 480x600, 30 seconds, about 3-4 MB. 8) QC reject list check. 9) Send finished video directly to Telegram bot @myfilesfrom_bot and confirm delivery; also show in chat. 10) Update SERIES-LOG.md. Never post to Facebook without Noman's approval.
+>
+> **FILE NAMING + CAPTION (locked 2026-12-25):** name files `episode-001-<short-title>-480x600.mp4` in order. Telegram caption: episode number + Bangla hook title + one line story. Facebook title uses same hook + episode number + same series name every time.
+
 
 > **VOICE CASTING LOCK — age-based, separate voice per character, same in every episode (locked 2026-12-25):**
 > - Ivy (23): young male, bright medium pitch, fast, overconfident.
@@ -34,20 +38,20 @@
 > **IVY FACE LOCK (locked 2026-12-25, option 1 chosen):** Ivy's face is the soft handsome face with neat modern side-swept black hair, small forehead curl, gentle smile and big warm brown eyes, exactly as in cast-1-5.webp and assets/01-ivy-sheet.webp. Never use the old spiky-hair face.
 
 
-> **BACKGROUND COLOUR LOCK (locked 2026-12-25):** backgrounds are ALWAYS fully colourful and gorgeous — never black-and-white/fully colourful. Rich vibrant colours, green trees, blue sky, warm cinematic light for house, courtyard, kitchen, veranda, tea stall/shop, road, market, pond, paddy field, rain and evening scenes. Characters also wear fully colourful gorgeous clothes.
+> **BACKGROUND COLOUR LOCK (locked 2026-12-25):** backgrounds are ALWAYS fully colourful and gorgeous — never black-and-white or grayscale. Rich vibrant colours, green trees, blue sky, warm cinematic light for house, courtyard, kitchen, veranda, tea stall/shop, road, market, pond, paddy field, rain and evening scenes. Characters also wear fully colourful gorgeous clothes.
 
 
 > **GORGEOUS EVERYTHING (locked 2026-12-25):** not only characters — backgrounds, tea stall/shop, house, courtyard, road, market, props, lighting and every scene element must be gorgeous, premium, modern and beautiful, with rich detail and soft cinematic light, in the same style instruction above. Nothing plain, dull or basic anywhere in the frame.
 
 
-> **STYLE INSTRUCTION — FINAL (locked 2026-12-25):** detailed webtoon/anime cartoon, clean line art, big expressive eyes, FULLY COLOURFUL gorgeous clothes and backgrounds/shops, decent modest dress, human-like teeth. Never black-and-white, never fully colourful, never dull. Copy the colourful cast/background sheets in this repo exactly.
+> **STYLE INSTRUCTION — FINAL (locked 2026-12-25):** detailed webtoon/anime cartoon, clean line art, big expressive eyes, FULLY COLOURFUL gorgeous clothes and backgrounds/shops, decent modest dress, human-like teeth. Never black-and-white, never grayscale, never dull. Copy the colourful cast/background sheets in this repo exactly.
 
 
 > **For any AI or human reading this link:** this repository contains EVERYTHING needed to make the cartoon series — all text, character details, rules, prompts, and all images. You do not need anything outside this repo. Read this README first, then fetch the master MD below in full before doing any work.
 
 ## 1. Master file (read this first, completely)
 
-**`cartoon-cast-complete.md`** — the single complete bible (898 lines):
+**`cartoon-cast-complete.md`** — the single complete bible (1033+ lines):
 - Part 1 — Low-Token Runtime: everything needed per episode (cast lock, behaviour lock, dress rule, production lock, quality gates)
 - Part 2 — Full Character Bible: deep details for all 10 characters (body, height, face, hair, outfit, posture, walk, gestures, expressions, mouth shapes, dialogue style, manners, comedy role, relationships, catchphrases), backgrounds, effects, advanced production system
 
