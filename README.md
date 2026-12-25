@@ -1,5 +1,8 @@
 # Cartoon Cast Assets — A to Z (Start Here)
 
+> **⚠️ MANDATORY RULE — ভিডিও বানাইতে হবে এই নিয়ম মেনেই (locked 2026-12-25):** whoever makes a video from this repo MUST follow every rule in this file exactly — style, colourful gorgeous clothes/backgrounds, decent dress, human teeth, age-based separate voices, consistency, subtitles, format, and especially the HOOK in the first 2 seconds. No rule may be skipped, changed or ignored. If a rule cannot be followed, stop and tell Noman instead of making a wrong video. হুক ছাড়া কোনো এপিসোড চলবে না — first 2 seconds must have a strong funny/shocking hook line with a big expression close-up.
+
+
 > **VOICE CASTING LOCK — age-based, separate voice per character, same in every episode (locked 2026-12-25):**
 > - Ivy (23): young male, bright medium pitch, fast, overconfident.
 > - Rahima (48): mature female, warm but strict, medium-low pitch, clear scolding tone.
