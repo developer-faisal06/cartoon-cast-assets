@@ -10,6 +10,40 @@ Keep these two image files in the same folder as this MD file. The links below t
 
 ![Characters 6-10: Hanif Kaka, Amena Dadi, Selim Chacha, Sharmin Bhabi, Jalil](cast-6-10.webp)
 
+### Per-character mega sheets
+
+Each sheet contains front / three-quarter / side views, 10 expressions, 7 mouth shapes, 6 poses, and close-ups of eyes, nose, lips, hands, feet, dress and signature item.
+
+![1 Ivy mega sheet](assets/01-ivy-sheet.webp)
+
+![2 Rahima mega sheet](assets/02-rahima-sheet.webp)
+
+![3 Karim mega sheet](assets/03-karim-sheet.webp)
+
+![4 Mitu mega sheet](assets/04-mitu-sheet.webp)
+
+![5 Ratan mega sheet](assets/05-ratan-sheet.webp)
+
+![6 Hanif Kaka mega sheet](assets/06-hanif-kaka-sheet.webp)
+
+![7 Amena Dadi mega sheet](assets/07-amena-dadi-sheet.webp)
+
+![8 Selim Chacha mega sheet](assets/08-selim-chacha-sheet.webp)
+
+![9 Sharmin Bhabi mega sheet](assets/09-sharmin-bhabi-sheet.webp)
+
+![10 Jalil mega sheet](assets/10-jalil-sheet.webp)
+
+### Backgrounds and effects
+
+![Backgrounds home](assets/backgrounds-home.webp)
+
+![Backgrounds village](assets/backgrounds-village.webp)
+
+![Backgrounds nature](assets/backgrounds-nature.webp)
+
+![Effects sheet](assets/effects-sheet.webp)
+
 ---
 
 # PART 1 — LOW-TOKEN RUNTIME (input this part per episode)
