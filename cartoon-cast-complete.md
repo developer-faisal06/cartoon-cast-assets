@@ -1,5 +1,8 @@
 
 
+> **SUBTITLE LOCK (locked 2026-12-25):** every video gets clear Bangla subtitles at the bottom, one short line at a time, timed exactly with the voice, large readable font with dark outline/shadow, never covering faces or mouths. If the user gives the script text, use it word for word; if only voice is given, transcribe it for subtitles.
+
+
 > **VOICE-ONLY WORKFLOW (locked 2026-12-25):** the user may give ONLY a voice/audio file plus this repo link. Then: transcribe the voice, split lines by speaker using the cast, reuse existing colourful backgrounds and character sheets, animate smooth modern motion with mouth movement timed to the voice, export 480x600, 30 seconds. Do not rewrite the story and do not regenerate character designs. This saves story-writing and voice-generation cost; remaining cost is transcription, scene assembly and rendering.
 
 
