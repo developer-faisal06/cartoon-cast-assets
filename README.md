@@ -1,5 +1,8 @@
 # Cartoon Cast Assets — A to Z (Start Here)
 
+> **COLOURFUL CLOTHES + HUMAN TEETH LOCK (locked 2026-12-25):** ALL clothing is fully colourful and gorgeous — shirt, pant, lungi, sari, kurti, panjabi, hoodie, everything. Never white/black/gray outfits. Ivy: sky-blue shirt, coral tee, indigo jeans, red gamchha. Rahima purple-magenta sari, Karim teal panjabi + orange scarf, Mitu green kurti + yellow dupatta, Ratan yellow hoodie + teal cap, Hanif maroon shirt + green apron, Amena sky-blue sari, Selim royal-blue t-shirt + olive cargo, Sharmin rose-pink hijab + plum dress, Jalil emerald polo + maroon cap. Backgrounds also fully colourful. Teeth of EVERY character must look like real human teeth: natural white teeth with subtle separations and natural gums, never cartoon block teeth, never fangs.
+
+
 > **IVY FACE LOCK (locked 2026-12-25, option 1 chosen):** Ivy's face is the soft handsome face with neat modern side-swept black hair, small forehead curl, gentle smile and big warm brown eyes, exactly as in cast-1-5.webp and assets/01-ivy-sheet.webp. Never use the old spiky-hair face.
 
 
