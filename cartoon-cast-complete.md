@@ -1,5 +1,8 @@
 
 
+> **GORGEOUS EVERYTHING (locked 2026-12-25):** not only characters — backgrounds, tea stall/shop, house, courtyard, road, market, props, lighting and every scene element must be gorgeous, premium, modern and beautiful, with rich detail and soft cinematic light, in the same style instruction above. Nothing plain, dull or basic anywhere in the frame.
+
+
 > **STYLE INSTRUCTION — READ CAREFULLY (locked 2026-12-25):** "Grayscale webtoon style" here does NOT mean fully black-and-white, and does NOT mean full colour. The approved look is: mostly black, white and gray clothing/backgrounds with clean line art and gray shading, warm natural skin tones, and ONE strong signature colour per character (Ivy red gamchha, Rahima purple sari border, Karim orange scarf, Mitu yellow dupatta, Ratan teal cap, Hanif green apron, Amena sky-blue sari border, Selim blue head gamchha, Sharmin rose-pink hijab, Jalil maroon cap). Exactly like the cast sheets in this repo — copy that look. Never make it pure black-and-white with no colour, and never make it fully colourful.
 
 > **Dress rule (locked 2026-12-25):** modern and gorgeous, but always decent, modest, respectable quality clothing — loose comfortable fit, no ripped or tight clothes, no exposed midriff — so small children can watch and learn good manners.
