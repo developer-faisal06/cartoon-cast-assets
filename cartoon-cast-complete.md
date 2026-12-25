@@ -896,3 +896,5 @@ Reusable effects: dust puff, sweat drop, anger mark, question mark, speed lines,
 ### 19.6 Honest limit
 
 This MD locks the complete system, but the MD alone does not render video. Quality comes from the approved asset library plus the workflow above being followed and QC-checked on the finished file. No episode is called perfect before the finished video is watched and approved.
+
+> **Motion & Clarity Lock (locked 2026-12-25):** character motion must be modern and very smooth — eased movements (slow-in/slow-out, never jerky cuts), gentle idle breathing/bobbing, smooth head/hand gestures, mouth opening/closing timed to voice at 24–30 fps, smooth camera push-in/pan with easing. Images must be extra clear/sharp: crisp line art, clean edges, high contrast, readable faces on a phone at 480×600, no blur, no pixelation. Goal: super-hit, viral, people love watching.
