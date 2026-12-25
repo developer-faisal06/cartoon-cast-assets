@@ -1,5 +1,8 @@
 # Cartoon Cast Assets — A to Z (Start Here)
 
+> **STYLE INSTRUCTION — READ CAREFULLY (locked 2026-12-25):** "Grayscale webtoon style" here does NOT mean fully black-and-white, and does NOT mean full colour. The approved look is: mostly black, white and gray clothing/backgrounds with clean line art and gray shading, warm natural skin tones, and ONE strong signature colour per character (Ivy red gamchha, Rahima purple sari border, Karim orange scarf, Mitu yellow dupatta, Ratan teal cap, Hanif green apron, Amena sky-blue sari border, Selim blue head gamchha, Sharmin rose-pink hijab, Jalil maroon cap). Exactly like the cast sheets in this repo — copy that look. Never make it pure black-and-white with no colour, and never make it fully colourful.
+
+
 > **For any AI or human reading this link:** this repository contains EVERYTHING needed to make the cartoon series — all text, character details, rules, prompts, and all images. You do not need anything outside this repo. Read this README first, then fetch the master MD below in full before doing any work.
 
 ## 1. Master file (read this first, completely)
