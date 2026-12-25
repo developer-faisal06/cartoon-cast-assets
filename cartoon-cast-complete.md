@@ -998,3 +998,13 @@ Changed face/hair/outfit/colour/height; black-and-white or dull background/cloth
 - Hook formulas: "আজ আমি ... করবই!" / "মা, একটা কথা বলি, রাগ করবা না তো?" / "এই প্ল্যানটা কেউ ধরতে পারবে না!" / character caught red-handed freeze-frame, then story starts.
 - Hook line is also the Facebook title hook and first subtitle line. Same hook style every episode for series identity, new words each episode.
 - Reject episode if first 2 seconds have no hook, no face, or no funny/shocking line.
+
+## 27. Professional Hook Instruction — advanced, detailed (locked 2026-12-25)
+This series is made fully professionally, so every hook must be built professionally, never casually:
+1. **0.0-0.5s Visual hook:** big funny/shocked expression close-up, bright colourful background, character already mid-action. No empty scene, no logo, no slow fade-in.
+2. **0.5-2.0s Verbal hook:** one short Bangla line (max 8 words) creating curiosity, conflict or a promise: challenge, secret, mistake, bet, or caught-red-handed moment.
+3. **Hook types, rotate:** (a) Challenge "আজ আমি ... করবই!" (b) Secret "মা, একটা কথা, রাগ করবা না তো?" (c) Plan "এই প্ল্যানটা কেউ ধরতে পারবে না!" (d) Caught freeze-frame then rewind (e) Question "জানো আজ কী হইছে?" (f) Opposite result shown first, then explain how.
+4. **Open loop:** hook must leave one unanswered question answered only at the punchline (27-30s). Never answer it early.
+5. **Same identity:** hook line = first subtitle = Facebook title hook. Same style/energy every episode, new words each time. Log hook type in SERIES-LOG.md, never repeat same hook two episodes in a row.
+6. **Delivery:** loudest clear voice, fast pace, big mouth movement, eyebrow/cheek acting, tiny comedy sound pop, camera quick push-in.
+7. **Test:** if a viewer can scroll past in 2 seconds without curiosity, hook failed — rewrite hook before making video. Professional series = professional hook, every episode, no exception.
