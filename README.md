@@ -1,5 +1,19 @@
 # Cartoon Cast Assets — A to Z (Start Here)
 
+> **VOICE CASTING LOCK — age-based, separate voice per character, same in every episode (locked 2026-12-25):**
+> - Ivy (23): young male, bright medium pitch, fast, overconfident.
+> - Rahima (48): mature female, warm but strict, medium-low pitch, clear scolding tone.
+> - Karim (55): older male, deep slow calm voice, slight gravel.
+> - Mitu (19): young female, light high pitch, playful teasing.
+> - Ratan (24): young male, higher excitable pitch, talks fast, laughs a lot.
+> - Hanif Kaka (50): mature male, dry medium-low voice, slow deadpan delivery.
+> - Amena Dadi (72): elderly female, thin soft slightly trembling voice, slow, mischievous.
+> - Selim Chacha (42): strong adult male, loud deep booming voice.
+> - Sharmin Bhabi (28): adult female, soft sweet medium pitch, calm mediator.
+> - Jalil (35): adult male, cheerful medium pitch, street-smart, energetic.
+> Older character = deeper/heavier voice; younger = lighter/higher voice. Never swap voices between characters, never use one narrator voice for all, and keep the same voice settings (pitch, speed, tone) in every episode of the series for consistency. Videos are made with Muse (Max) using this repo as the single source.
+
+
 > **LONG SERIES CONSISTENCY LOCK (locked 2026-12-25):** this is a long-running series, not one-off videos. In EVERY episode keep identical: character faces (Ivy option-1 face), hairstyles, body proportions and heights, colourful outfits and signature items, human-like teeth, voices, catchphrases, behaviour, relationships, house/tea-stall/village locations, colourful gorgeous backgrounds, subtitle style, 480x600 30-second format and smooth modern motion. Always use the cast sheets, mega sheets and background sheets in this repo as reference; never redesign a character or place. Before making an episode, read SERIES-LOG.md; after finishing, add the episode row (title, characters, location, 1-line story, running gag/callback, link) and update continuity notes. Reuse running gags and callbacks, never contradict earlier episodes, and number episodes in order.
 
 
