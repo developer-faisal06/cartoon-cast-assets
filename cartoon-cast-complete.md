@@ -287,7 +287,7 @@ These details must stay identical in every image, scene and video.
 - Detailed fully colourful gorgeous webtoon/anime cartoon
 - Clean black line art
 - Big expressive eyes
-- Detailed cross-hatching and soft gray shading
+- Detailed cross-hatching and rich colourful shading
 - Detailed Bangladeshi village backgrounds
 - Expressive facial acting and readable silhouettes
 - Not stickman
@@ -394,7 +394,7 @@ Create Ivy, a 23-year-old Bangladeshi village comedy cartoon character, slim and
 Use this first to create the permanent reference sheet.
 
 ```text
-Professional animation character model sheet of Ivy, the same 23-year-old slim Bangladeshi village man in every panel: neat modern side-swept black hair with one small forehead curl on the viewer's left forehead, soft handsome face, big eyes, thick eyebrows, long pointed nose, gentle smile, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers and bright red gamchha over his left shoulder. Show full-body front view, three-quarter view, side view and back view in one row, identical height and proportions, neutral standing pose, plain very light gray background. Detailed fully colourful gorgeous webtoon/anime line art with gray shading; fully colourful gorgeous outfit, bright red gamchha. Clean model-sheet layout, no text, no labels, no extra characters, no cropped feet, correct hands with five fingers each.
+Professional animation character model sheet of Ivy, the same 23-year-old slim Bangladeshi village man in every panel: neat modern side-swept black hair with one small forehead curl on the viewer's left forehead, soft handsome face, big eyes, thick eyebrows, long pointed nose, gentle smile, neat modern buttoned shirt over plain tee, clean straight jeans, sneakers and bright red gamchha over his left shoulder. Show full-body front view, three-quarter view, side view and back view in one row, identical height and proportions, neutral standing pose, plain very light gray background. Detailed fully colourful gorgeous webtoon/anime line art with rich colourful shading; fully colourful gorgeous outfit, bright red gamchha. Clean model-sheet layout, no text, no labels, no extra characters, no cropped feet, correct hands with five fingers each.
 ```
 
 ---
@@ -402,7 +402,7 @@ Professional animation character model sheet of Ivy, the same 23-year-old slim B
 ## 6. Expression Sheet Prompt
 
 ```text
-Expression sheet of the exact same cartoon character Ivy: slim 23-year-old Bangladeshi village man, neat modern side-swept black hair with one small forehead curl on the viewer's left forehead, soft handsome face, big expressive eyes, thick eyebrows, long pointed nose, neat modern shirt and bright red gamchha on his left shoulder. Show eight head-and-shoulders expressions in a clean 4 by 2 grid: confident smile, laughing, shocked, angry, scared, confused, embarrassed, and caught-red-handed guilty expression. Same face and proportions in every panel. Detailed fully colourful gorgeous webtoon/anime cartoon, clean black line art, gray shading, fully colourful gorgeous outfit, bright red gamchha, plain light gray background, no text, no labels, no extra characters.
+Expression sheet of the exact same cartoon character Ivy: slim 23-year-old Bangladeshi village man, neat modern side-swept black hair with one small forehead curl on the viewer's left forehead, soft handsome face, big expressive eyes, thick eyebrows, long pointed nose, neat modern shirt and bright red gamchha on his left shoulder. Show eight head-and-shoulders expressions in a clean 4 by 2 grid: confident smile, laughing, shocked, angry, scared, confused, embarrassed, and caught-red-handed guilty expression. Same face and proportions in every panel. Detailed fully colourful gorgeous webtoon/anime cartoon, clean black line art, rich colourful shading, fully colourful gorgeous outfit, bright red gamchha, plain light gray background, no text, no labels, no extra characters.
 ```
 
 ---
@@ -410,7 +410,7 @@ Expression sheet of the exact same cartoon character Ivy: slim 23-year-old Bangl
 ## 7. Mouth / Lip-Sync Sheet Prompt
 
 ```text
-Lip-sync mouth-shape sheet of the exact same cartoon character Ivy, head and shoulders, front view, same neat modern side-swept hair with one large forehead curl, soft handsome face, big eyes, thick eyebrows, long pointed nose, neat modern shirt and red gamchha. Show eight mouth shapes in a clean grid: mouth fully closed, small smile, slightly open, wide open speaking, round O mouth, teeth showing, shouting mouth, and embarrassed tight-lip mouth. Keep the eyes, nose, hair, face shape and head position identical; change only the mouth and small cheek movement. Detailed fully colourful gorgeous webtoon/anime line art, gray shading, fully colourful gorgeous outfit, bright red gamchha, plain light gray background, no text, no labels.
+Lip-sync mouth-shape sheet of the exact same cartoon character Ivy, head and shoulders, front view, same neat modern side-swept hair with one small forehead curl, soft handsome face, big eyes, thick eyebrows, long pointed nose, neat modern shirt and red gamchha. Show eight mouth shapes in a clean grid: mouth fully closed, small smile, slightly open, wide open speaking, round O mouth, teeth showing, shouting mouth, and embarrassed tight-lip mouth. Keep the eyes, nose, hair, face shape and head position identical; change only the mouth and small cheek movement. Detailed fully colourful gorgeous webtoon/anime line art, rich colourful shading, fully colourful gorgeous outfit, bright red gamchha, plain light gray background, no text, no labels.
 ```
 
 ### Lip-sync rules
@@ -428,7 +428,7 @@ Lip-sync mouth-shape sheet of the exact same cartoon character Ivy, head and sho
 ## 8. Pose and Action Sheet Prompt
 
 ```text
-Action pose sheet of the exact same cartoon character Ivy: slim 23-year-old Bangladeshi village man, neat modern side-swept hair with one large forehead curl, neat modern shirt, straight jeans, sneakers and bright red gamchha over his left shoulder. Show six full-body poses: standing confidently with hands on hips, tapping his temple while getting an idea, flicking the red gamchha over his shoulder, running in panic, sitting on the ground embarrassed, and freezing in shock with both hands raised. Same face, body proportions and outfit in every pose. Detailed fully colourful gorgeous webtoon/anime cartoon, clean line art, gray shading, fully colourful gorgeous outfit, bright red gamchha, plain light gray background, no text, no extra characters, correct hands and feet.
+Action pose sheet of the exact same cartoon character Ivy: slim 23-year-old Bangladeshi village man, neat modern side-swept hair with one small forehead curl, neat modern shirt, straight jeans, sneakers and bright red gamchha over his left shoulder. Show six full-body poses: standing confidently with hands on hips, tapping his temple while getting an idea, flicking the red gamchha over his shoulder, running in panic, sitting on the ground embarrassed, and freezing in shock with both hands raised. Same face, body proportions and outfit in every pose. Detailed fully colourful gorgeous webtoon/anime cartoon, clean line art, rich colourful shading, fully colourful gorgeous outfit, bright red gamchha, plain light gray background, no text, no extra characters, correct hands and feet.
 ```
 
 ---
@@ -459,7 +459,7 @@ Keep the same house, courtyard, tea stall and road design across episodes so the
 ## 10. Advanced Animation Prompt Template
 
 ```text
-Animate this portrait 4:5 fully colourful gorgeous Bangladeshi village-family cartoon scene for exactly [SECONDS] seconds. Keep Ivy's face, neat modern side-swept hair with one large forehead curl, neat modern shirt, straight jeans and bright red gamchha completely consistent. Ivy performs this action: [ACTION]. His mouth opens and closes naturally in time with the Bangla dialogue, closing fully during silence. Add natural blinking, eyebrow movement, slight head tilt, breathing, hand gestures and cloth movement in the red gamchha. Use a slow cinematic push-in, then a quick cut to a close-up reaction at the punchline. Separate foreground, character and background layers with subtle parallax. Detailed fully colourful gorgeous webtoon/anime style, clean line art, only the gamchha in strong red colour. No face morphing, no changing clothes, no extra fingers, no warped hands, no random text, no subtitles burned into the scene, no photorealistic or 3D look.
+Animate this portrait 4:5 fully colourful gorgeous Bangladeshi village-family cartoon scene for exactly [SECONDS] seconds. Keep Ivy's face, neat modern side-swept hair with one small forehead curl, neat modern shirt, straight jeans and bright red gamchha completely consistent. Ivy performs this action: [ACTION]. His mouth opens and closes naturally in time with the Bangla dialogue, closing fully during silence. Add natural blinking, eyebrow movement, slight head tilt, breathing, hand gestures and cloth movement in the red gamchha. Use a slow cinematic push-in, then a quick cut to a close-up reaction at the punchline. Separate foreground, character and background layers with subtle parallax. Detailed fully colourful gorgeous webtoon/anime style, clean line art, only the gamchha in strong red colour. No face morphing, no changing clothes, no extra fingers, no warped hands, no random text, no subtitles burned into the scene, no photorealistic or 3D look.
 ```
 
 ### Animation quality checklist
@@ -560,7 +560,7 @@ Selim Chacha 175 cm > Hanif Kaka 173 cm > Ivy 170 cm > Karim 168 cm > Jalil 165 
 
 ### 1. আইভি (Ivy) — 23, son
 
-Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, neat modern side-swept hair with one large forehead curl, neat modern shirt, straight jeans, bright red gamchha. Overconfident shortcut-seeker whose plan backfires. Voice: energetic young adult male, slightly nasal.
+Full detail is in sections 2, 3 and 3A. Height 170 cm, slim, neat modern side-swept hair with one small forehead curl, neat modern shirt, straight jeans, bright red gamchha. Overconfident shortcut-seeker whose plan backfires. Voice: energetic young adult male, slightly nasal.
 
 ### 2. রহিমা (Rahima) — 48, mother
 
@@ -839,7 +839,7 @@ ivy-ep01-final-30s-480x600.mp4
 ## 17. One-Line Character Summary
 
 ```text
-Ivy is a slim, overconfident 23-year-old Bangladeshi village man with neat modern side-swept hair, one large forehead curl, a neat modern shirt, straight jeans and a signature bright red gamchha; in every 30-second fully colourful gorgeous webtoon comedy, his shortcut plan backfires and he pretends it was his plan all along.
+Ivy is a slim, overconfident 23-year-old Bangladeshi village man with neat modern side-swept hair, one small forehead curl, a neat modern shirt, straight jeans and a signature bright red gamchha; in every 30-second fully colourful gorgeous webtoon comedy, his shortcut plan backfires and he pretends it was his plan all along.
 ```
 
 ---
