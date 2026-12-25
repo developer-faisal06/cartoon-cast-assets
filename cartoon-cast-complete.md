@@ -989,3 +989,9 @@ Changed face/hair/outfit/colour/height; black-and-white or dull background/cloth
 - Thumbnail/first frame: biggest funny expression, 2 characters max, bright colourful background, no small text; first frame must work as thumbnail.
 - Title/caption for Facebook: short Bangla hook question, episode number, same series name every time; show Noman title+video before posting.
 - Retention: hook in first 2s, new visual change every 3-4s, twist before 27s, punchline last, loop-friendly ending reaction.
+
+## 26. Hook System — first 2 seconds decide everything
+- Every episode starts with a strong hook in 0-2s: shocking funny line, big expression close-up, or a question viewers must stay to answer. Never start slow, never start with empty background.
+- Hook formulas: "আজ আমি ... করবই!" / "মা, একটা কথা বলি, রাগ করবা না তো?" / "এই প্ল্যানটা কেউ ধরতে পারবে না!" / character caught red-handed freeze-frame, then story starts.
+- Hook line is also the Facebook title hook and first subtitle line. Same hook style every episode for series identity, new words each episode.
+- Reject episode if first 2 seconds have no hook, no face, or no funny/shocking line.
