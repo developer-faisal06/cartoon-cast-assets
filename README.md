@@ -29,13 +29,13 @@
 > **IVY FACE LOCK (locked 2026-12-25, option 1 chosen):** Ivy's face is the soft handsome face with neat modern side-swept black hair, small forehead curl, gentle smile and big warm brown eyes, exactly as in cast-1-5.webp and assets/01-ivy-sheet.webp. Never use the old spiky-hair face.
 
 
-> **BACKGROUND COLOUR LOCK (locked 2026-12-25):** backgrounds are ALWAYS fully colourful and gorgeous — never black-and-white/grayscale. Rich vibrant colours, green trees, blue sky, warm cinematic light for house, courtyard, kitchen, veranda, tea stall/shop, road, market, pond, paddy field, rain and evening scenes. Only the characters keep the grayscale-plus-signature-colour look.
+> **BACKGROUND COLOUR LOCK (locked 2026-12-25):** backgrounds are ALWAYS fully colourful and gorgeous — never black-and-white/fully colourful. Rich vibrant colours, green trees, blue sky, warm cinematic light for house, courtyard, kitchen, veranda, tea stall/shop, road, market, pond, paddy field, rain and evening scenes. Characters also wear fully colourful gorgeous clothes.
 
 
 > **GORGEOUS EVERYTHING (locked 2026-12-25):** not only characters — backgrounds, tea stall/shop, house, courtyard, road, market, props, lighting and every scene element must be gorgeous, premium, modern and beautiful, with rich detail and soft cinematic light, in the same style instruction above. Nothing plain, dull or basic anywhere in the frame.
 
 
-> **STYLE INSTRUCTION — READ CAREFULLY (locked 2026-12-25):** "Grayscale webtoon style" here does NOT mean fully black-and-white, and does NOT mean full colour. The approved look is: mostly black, white and gray clothing/backgrounds with clean line art and gray shading, warm natural skin tones, and ONE strong signature colour per character (Ivy red gamchha, Rahima purple sari border, Karim orange scarf, Mitu yellow dupatta, Ratan teal cap, Hanif green apron, Amena sky-blue sari border, Selim blue head gamchha, Sharmin rose-pink hijab, Jalil maroon cap). Exactly like the cast sheets in this repo — copy that look. Never make it pure black-and-white with no colour, and never make it fully colourful.
+> **STYLE INSTRUCTION — FINAL (locked 2026-12-25):** detailed webtoon/anime cartoon, clean line art, big expressive eyes, FULLY COLOURFUL gorgeous clothes and backgrounds/shops, decent modest dress, human-like teeth. Never black-and-white, never fully colourful, never dull. Copy the colourful cast/background sheets in this repo exactly.
 
 
 > **For any AI or human reading this link:** this repository contains EVERYTHING needed to make the cartoon series — all text, character details, rules, prompts, and all images. You do not need anything outside this repo. Read this README first, then fetch the master MD below in full before doing any work.
@@ -79,7 +79,7 @@ Backgrounds and effects:
 
 ## 3. Locked rules (summary — full text in the master MD)
 
-- Style: detailed grayscale webtoon/anime, clean line art, big expressive eyes, detailed backgrounds, ONE signature colour per character, rest grayscale. NOT stickman, NOT doodle, NOT full-colour cute cartoon.
+- Style: detailed fully colourful gorgeous webtoon/anime, clean line art, big expressive eyes, detailed backgrounds. NOT stickman, NOT doodle, NOT cute cartoon.
 - Dress rule: modern, gorgeous, professional — but always decent, modest, respectable quality; loose fit, no ripped/tight clothes, no exposed midriff. Small children must be able to watch and learn good manners.
 - Cast: 10 locked characters (above). Max 3 speaking per video. Ivy is not mandatory; choose per story.
 - Episode: 30 seconds, Facebook Feed 4:5, export 480×600, about 3–4 MB, H.264 MP4 24–30 fps, video 700–900 kbps, AAC 64–96 kbps.
@@ -98,3 +98,5 @@ Backgrounds and effects:
 Repo: https://github.com/developer-faisal06/cartoon-cast-assets (public)
 
 > **Motion & Clarity Lock (locked 2026-12-25):** character motion must be modern and very smooth — eased movements (slow-in/slow-out, never jerky cuts), gentle idle breathing/bobbing, smooth head/hand gestures, mouth opening/closing timed to voice at 24–30 fps, smooth camera push-in/pan with easing. Images must be extra clear/sharp: crisp line art, clean edges, high contrast, readable faces on a phone at 480×600, no blur, no pixelation. Goal: super-hit, viral, people love watching.
+
+> **ADVANCED DEEP UPDATE (locked 2026-12-25):** master MD now has Part 3 Advanced Deep Production Bible — final style lock, voice bible by age, long-series consistency system, deep quality gates and episode checklist. Read Part 1 + Part 3 for every episode.
