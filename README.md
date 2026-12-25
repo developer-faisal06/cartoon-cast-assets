@@ -1,5 +1,8 @@
 # Cartoon Cast Assets — A to Z (Start Here)
 
+> **LONG SERIES CONSISTENCY LOCK (locked 2026-12-25):** this is a long-running series, not one-off videos. In EVERY episode keep identical: character faces (Ivy option-1 face), hairstyles, body proportions and heights, colourful outfits and signature items, human-like teeth, voices, catchphrases, behaviour, relationships, house/tea-stall/village locations, colourful gorgeous backgrounds, subtitle style, 480x600 30-second format and smooth modern motion. Always use the cast sheets, mega sheets and background sheets in this repo as reference; never redesign a character or place. Before making an episode, read SERIES-LOG.md; after finishing, add the episode row (title, characters, location, 1-line story, running gag/callback, link) and update continuity notes. Reuse running gags and callbacks, never contradict earlier episodes, and number episodes in order.
+
+
 > **SUBTITLE LOCK (locked 2026-12-25):** every video gets clear Bangla subtitles at the bottom, one short line at a time, timed exactly with the voice, large readable font with dark outline/shadow, never covering faces or mouths. If the user gives the script text, use it word for word; if only voice is given, transcribe it for subtitles.
 
 
