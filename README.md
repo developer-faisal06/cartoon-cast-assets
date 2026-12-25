@@ -1,7 +1,62 @@
-# Cartoon Cast Assets
+# Cartoon Cast Assets — A to Z (Start Here)
 
-10-character Bangladeshi village-family cartoon cast.
+> **For any AI or human reading this link:** this repository contains EVERYTHING needed to make the cartoon series — all text, character details, rules, prompts, and all images. You do not need anything outside this repo. Read this README first, then fetch the master MD below in full before doing any work.
 
-- `cartoon-cast-complete.md` — complete character MD (Part 1 low-token runtime, Part 2 full bible, advanced production system)
-- `cast-1-5.webp`, `cast-6-10.webp` — cast sheets
-- `assets/` — per-character mega sheets, backgrounds, effects
+## 1. Master file (read this first, completely)
+
+**`cartoon-cast-complete.md`** — the single complete bible (898 lines):
+- Part 1 — Low-Token Runtime: everything needed per episode (cast lock, behaviour lock, dress rule, production lock, quality gates)
+- Part 2 — Full Character Bible: deep details for all 10 characters (body, height, face, hair, outfit, posture, walk, gestures, expressions, mouth shapes, dialogue style, manners, comedy role, relationships, catchphrases), backgrounds, effects, advanced production system
+
+Raw text (fetch this URL to read the full MD as plain text):
+https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/cartoon-cast-complete.md
+
+GitHub page:
+https://github.com/developer-faisal06/cartoon-cast-assets/blob/main/cartoon-cast-complete.md
+
+## 2. All images (absolute links — load anywhere with internet)
+
+Cast sheets:
+- Characters 1–5: https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/cast-1-5.webp
+- Characters 6–10: https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/cast-6-10.webp
+
+Per-character mega sheets (front / three-quarter / side views, 10 expressions, 7 mouth shapes, 6 poses, close-ups of eyes, nose, lips, hands, feet, dress, signature item):
+1. আইভি (Ivy): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/01-ivy-sheet.webp
+2. রহিমা (Rahima): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/02-rahima-sheet.webp
+3. করিম (Karim): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/03-karim-sheet.webp
+4. মিতু (Mitu): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/04-mitu-sheet.webp
+5. রতন (Ratan): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/05-ratan-sheet.webp
+6. হানিফ কাকা (Hanif Kaka): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/06-hanif-kaka-sheet.webp
+7. আমেনা দাদি (Amena Dadi): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/07-amena-dadi-sheet.webp
+8. সেলিম চাচা (Selim Chacha): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/08-selim-chacha-sheet.webp
+9. শারমিন ভাবি (Sharmin Bhabi): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/09-sharmin-bhabi-sheet.webp
+10. জলিল (Jalil): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/10-jalil-sheet.webp
+
+Backgrounds and effects:
+- Home (courtyard, kitchen, veranda, night veranda): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/backgrounds-home.webp
+- Village (tea stall, road/rickshaw point, market, pond): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/backgrounds-village.webp
+- Nature (paddy field, rainy lane, school road, evening courtyard): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/backgrounds-nature.webp
+- Effects (dust, sweat, anger, question, speed lines, heart, star, rain, leaf, tea steam): https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/effects-sheet.webp
+- Asset index: https://raw.githubusercontent.com/developer-faisal06/cartoon-cast-assets/main/assets/ASSET-INDEX.md
+
+## 3. Locked rules (summary — full text in the master MD)
+
+- Style: detailed grayscale webtoon/anime, clean line art, big expressive eyes, detailed backgrounds, ONE signature colour per character, rest grayscale. NOT stickman, NOT doodle, NOT full-colour cute cartoon.
+- Dress rule: modern, gorgeous, professional — but always decent, modest, respectable quality; loose fit, no ripped/tight clothes, no exposed midriff. Small children must be able to watch and learn good manners.
+- Cast: 10 locked characters (above). Max 3 speaking per video. Ivy is not mandatory; choose per story.
+- Episode: 30 seconds, Facebook Feed 4:5, export 480×600, about 3–4 MB, H.264 MP4 24–30 fps, video 700–900 kbps, AAC 64–96 kbps.
+- Story shape: 0–2s hook, 2–8s setup, 8–20s complication, 20–27s twist, 27–30s punchline. About 65–80 Bangla dialogue words.
+- Dialogue comes from characters' mouths; speaking mouth must open/close timed with the voice. No narrator voice.
+- Reuse these approved sheets; do not redesign characters. At most 1–2 new scene images per episode if truly needed.
+- Quality gate: reject changed face/hair/outfit/colour/height, mouth not moving with voice or moving in silence, distorted hands/feet, extra characters, unclear audio, wrong size/duration.
+
+## 4. How another AI should use this repo
+
+1. Fetch and read the master MD raw URL above in full.
+2. Open the cast sheet + the mega sheet of each character in the story; use them as exact identity/outfit references.
+3. Follow Part 1 of the MD for the episode; use Part 2 only for detail/consistency questions.
+4. If you cannot open image links, tell the user — do not invent character designs from text alone when the sheets exist here.
+
+Repo: https://github.com/developer-faisal06/cartoon-cast-assets (public)
+
+> **Motion & Clarity Lock (locked 2026-12-25):** character motion must be modern and very smooth — eased movements (slow-in/slow-out, never jerky cuts), gentle idle breathing/bobbing, smooth head/hand gestures, mouth opening/closing timed to voice at 24–30 fps, smooth camera push-in/pan with easing. Images must be extra clear/sharp: crisp line art, clean edges, high contrast, readable faces on a phone at 480×600, no blur, no pixelation. Goal: super-hit, viral, people love watching.
